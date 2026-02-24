@@ -1,0 +1,4 @@
+all first names start with a vowel
+all first names must be an animal
+all surnames must be a country
+USA is not allowed to be a surname
