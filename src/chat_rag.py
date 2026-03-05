@@ -71,6 +71,7 @@ END OF RULES
 
 def chat_rag_enforcement():
     store = load_store()
+    
     print("RAG Chat with Rule Enforcement — type 'exit' to quit\n")
 
     while True:

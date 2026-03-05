@@ -3,7 +3,7 @@
     #for i in range(0, len(words), chunk_size):
     #    yield " ".join(words[i:i + chunk_size])
 
-def chunk_text(text, chunk_size=20, overlap=5): #200,50
+def chunk_text(text, chunk_size=200, overlap=50):
     words = text.split()
     start = 0
     while start < len(words):
