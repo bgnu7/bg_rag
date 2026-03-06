@@ -9,14 +9,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 .\.venv\Scripts\Activate.ps1
 ```
 
-**Build the vector index** (must be run from the `src/` directory, or with `src/` on PYTHONPATH):
+**Build the vector index:**
 ```bash
-cd src && python build_index.py
+PYTHONPATH=src .venv/Scripts/python.exe src/build_index.py
 ```
 
 **Run the chat interface:**
 ```bash
-cd src && python chat_rag.py
+PYTHONPATH=src .venv/Scripts/python.exe src/chat_rag.py
 ```
 
 **Run tests:**
@@ -24,7 +24,7 @@ cd src && python chat_rag.py
 pytest
 ```
 
-> All `src/` scripts use bare module imports (e.g. `from vector_store import ...`), so they must be run from within the `src/` directory.
+> `src/` scripts use bare module imports and a relative `documents/` path, so they must be run from the project root with `PYTHONPATH=src`.
 
 ## Architecture
 
